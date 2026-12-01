@@ -1,9 +1,33 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-11-29T20:29:07.955962Z",
-  "generated_date": "2026-11-29",
-  "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on regulation, product + fintech innovation.",
+  "generated_at": "2026-12-01T01:58:50.200738Z",
+  "generated_date": "2026-12-01",
+  "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
   "articles": [
+    {
+      "title": "Trump, Democrats target credit cards",
+      "link": "https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/",
+      "description": "The president and Congress could agree on measures that affect interest rates and swipe fees, but which legislation has a chance of passage?",
+      "published": "Mon, 30 Nov 2026 10:08:20 -0500"
+    },
+    {
+      "title": "Trade groups to set standards",
+      "link": "https://www.paymentsdive.com/news/trade-groups-to-set-standards/875847/",
+      "description": "Several payments industry groups are convening fintech firms and banks to simplify the process of vetting and accessing third parties.",
+      "published": "Mon, 30 Nov 2026 09:30:27 -0500"
+    },
+    {
+      "title": "Card-not-present fraud is evolving. Is payment security keeping up?",
+      "link": "https://www.paymentsdive.com/spons/card-not-present-fraud-is-evolving-is-payment-security-keeping-up/875011/",
+      "description": "As AI gives old fraud tactics new power, can your payment security keep pace with the threat?",
+      "published": "Mon, 30 Nov 2026 05:00:00 -0500"
+    },
+    {
+      "title": "When AI agents shop, the payment moment still belongs to the customer",
+      "link": "https://www.paymentsdive.com/spons/when-ai-agents-shop-the-payment-moment-still-belongs-to-the-customer/875283/",
+      "description": "Shoppers use AI to shop, but who pays? Discover why the payment moment still belongs to the customer.",
+      "published": "Mon, 30 Nov 2026 05:00:00 -0500"
+    },
     {
       "title": "California fines Afterpay $2.7M",
       "link": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/",
@@ -13,7 +37,7 @@
     {
       "title": "Illinois fights for interchange law",
       "link": "https://www.paymentsdive.com/news/illinois-fights-for-interchange-law/875779/",
-      "description": "The state&rsquo;s attorney general filed a brief in appellate court Monday stressing the invalidity of a federal move to stop the Illinois Interchange Fee Prohibition Act.",
+      "description": "The state&rsquo;s attorney general filed a brief in appellate court stressing the invalidity of a federal move to stop the Illinois Interchange Fee Prohibition Act.",
       "published": "Wed, 25 Nov 2026 11:03:00 -0500"
     },
     {
@@ -27,30 +51,6 @@
       "link": "https://www.paymentsdive.com/news/adyen-co-founder-van-der-does-step-down-uytdehaage/875648/",
       "description": "&ldquo;I feel my cycle is complete,&rdquo; Pieter van der Does, also co-CEO, wrote after 20 years with Adyen. &ldquo;This is the right moment for me to step down.&rdquo;",
       "published": "Tue, 24 Nov 2026 13:51:00 -0500"
-    },
-    {
-      "title": "Payoneer gets conditional approval for trust bank",
-      "link": "https://www.paymentsdive.com/news/payoneer-gets-conditional-approval-trust-bank-occ-payo-digital/875545/",
-      "description": "The cross-border payments company, which applied for a trust charter in February, is one of several payments firms that sought a charter from the OCC this year.",
-      "published": "Tue, 24 Nov 2026 10:48:00 -0500"
-    },
-    {
-      "title": "Intermex sues Western Union",
-      "link": "https://www.paymentsdive.com/news/intermex-sues-western-union/875625/",
-      "description": "The long-time remittance provider walked away from a $500 million merger deal due to &ldquo;buyer&rsquo;s remorse,&rdquo; Intermex alleged in a Tuesday lawsuit.",
-      "published": "Tue, 24 Nov 2026 10:48:00 -0500"
-    },
-    {
-      "title": "PayPal\u2019s new CFO lands big pay",
-      "link": "https://www.paymentsdive.com/news/incoming-paypal-cfo-30m-stock-bonuses-comp-turnaround-strategy/875474/",
-      "description": "The digital payments player handed Claire Bramley, an HP alum, a $30 million pay package to take the chief financial officer post in February.",
-      "published": "Mon, 23 Nov 2026 10:39:00 -0500"
-    },
-    {
-      "title": "Fed president pitches FedNow",
-      "link": "https://www.paymentsdive.com/news/federal-reserve-president-faster-payments-fednow/875321/",
-      "description": "Jeff Schmid, who leads the Kansas City Federal Reserve, nudged credit union executives last week to adopt faster payment options, like FedNow.",
-      "published": "Mon, 23 Nov 2026 09:20:00 -0500"
     }
   ]
 }
