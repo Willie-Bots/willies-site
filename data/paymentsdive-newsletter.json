@@ -1,9 +1,21 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-01T01:58:50.200738Z",
-  "generated_date": "2026-12-01",
+  "generated_at": "2026-12-02T10:49:19.255000Z",
+  "generated_date": "2026-12-02",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
   "articles": [
+    {
+      "title": "Agentic fraud creeps into holidays",
+      "link": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/",
+      "description": "For consumers eager to try agentic payments, and retailers seeking to cash in on them, fraudsters are lurking.",
+      "published": "Tue, 01 Dec 2026 10:50:00 -0500"
+    },
+    {
+      "title": "Airwallex creates chief AI post",
+      "link": "https://www.paymentsdive.com/news/airwallex-creates-chief-ai-post/875978/",
+      "description": "The business payments and finance firm is tasking Lance Co Ting Keh with expanding artificial intelligence capabilities across its software products.",
+      "published": "Tue, 01 Dec 2026 10:27:00 -0500"
+    },
     {
       "title": "Trump, Democrats target credit cards",
       "link": "https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/",
@@ -39,18 +51,6 @@
       "link": "https://www.paymentsdive.com/news/illinois-fights-for-interchange-law/875779/",
       "description": "The state&rsquo;s attorney general filed a brief in appellate court stressing the invalidity of a federal move to stop the Illinois Interchange Fee Prohibition Act.",
       "published": "Wed, 25 Nov 2026 11:03:00 -0500"
-    },
-    {
-      "title": "Cap One pursues payments modernization",
-      "link": "https://www.paymentsdive.com/news/cap-one-pursues-payments-modernization/875673/",
-      "description": "The bank&rsquo;s investments in real-time and cloud-based rails are letting it keep pace with technology advances, a top payments executive said.",
-      "published": "Tue, 24 Nov 2026 17:34:00 -0500"
-    },
-    {
-      "title": "Adyen co-founder to step down",
-      "link": "https://www.paymentsdive.com/news/adyen-co-founder-van-der-does-step-down-uytdehaage/875648/",
-      "description": "&ldquo;I feel my cycle is complete,&rdquo; Pieter van der Does, also co-CEO, wrote after 20 years with Adyen. &ldquo;This is the right moment for me to step down.&rdquo;",
-      "published": "Tue, 24 Nov 2026 13:51:00 -0500"
     }
   ]
 }
