@@ -1,9 +1,21 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-02T10:49:19.255000Z",
-  "generated_date": "2026-12-02",
+  "generated_at": "2026-12-03T15:01:42.607496Z",
+  "generated_date": "2026-12-03",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
   "articles": [
+    {
+      "title": "Inside Block\u2019s $1.6B legal spending",
+      "link": "https://www.paymentsdive.com/news/inside-blocks-16b-legal-spending/876142/",
+      "description": "The Cash App parent appears keen to resolve legal issues arising from compliance issues, with three recent settlements of nearly $1.6 billion.",
+      "published": "Wed, 02 Dec 2026 10:45:03 -0500"
+    },
+    {
+      "title": "How B2B payments are evolving",
+      "link": "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/",
+      "description": "Technology catalysts may finally help steer business-to-business payments to electronic rails, benefitting supplier-buyer transactions.",
+      "published": "Wed, 02 Dec 2026 10:25:00 -0500"
+    },
     {
       "title": "Agentic fraud creeps into holidays",
       "link": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/",
@@ -39,18 +51,6 @@
       "link": "https://www.paymentsdive.com/spons/when-ai-agents-shop-the-payment-moment-still-belongs-to-the-customer/875283/",
       "description": "Shoppers use AI to shop, but who pays? Discover why the payment moment still belongs to the customer.",
       "published": "Mon, 30 Nov 2026 05:00:00 -0500"
-    },
-    {
-      "title": "California fines Afterpay $2.7M",
-      "link": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/",
-      "description": "The state imposed the penalty on Block&rsquo;s buy now, pay later business after finding the company failed to assess customers&rsquo; ability to&nbsp;repay loans.",
-      "published": "Wed, 25 Nov 2026 11:05:00 -0500"
-    },
-    {
-      "title": "Illinois fights for interchange law",
-      "link": "https://www.paymentsdive.com/news/illinois-fights-for-interchange-law/875779/",
-      "description": "The state&rsquo;s attorney general filed a brief in appellate court stressing the invalidity of a federal move to stop the Illinois Interchange Fee Prohibition Act.",
-      "published": "Wed, 25 Nov 2026 11:03:00 -0500"
     }
   ]
 }
