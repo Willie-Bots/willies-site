@@ -1,7 +1,7 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-04T20:48:18.320210Z",
-  "generated_date": "2026-12-04",
+  "generated_at": "2026-12-05T20:27:53.833824Z",
+  "generated_date": "2026-12-05",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
   "articles": [
     {
@@ -9,12 +9,6 @@
       "link": "https://www.paymentsdive.com/news/amex-touts-transit-payments/876430/",
       "description": "As American Express expands tap-to-pay into new markets, transit riders are using their Amex cards to pay for commutes.",
       "published": "Fri, 04 Dec 2026 10:43:47 -0500"
-    },
-    {
-      "title": "BNPL use surges for holiday retail",
-      "link": "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/",
-      "description": "Buy now, pay later spending increased as cash-strapped consumers turned to the financing tool over the Black Friday-Cyber Monday weekend.",
-      "published": "Fri, 04 Dec 2026 07:27:09 -0500"
     },
     {
       "title": "FedNow adds cross-border option",
@@ -51,6 +45,12 @@
       "link": "https://www.paymentsdive.com/news/airwallex-creates-chief-ai-post/875978/",
       "description": "The business payments and finance firm is tasking Lance Co Ting Keh with expanding artificial intelligence capabilities across its software products.",
       "published": "Tue, 01 Dec 2026 10:27:00 -0500"
+    },
+    {
+      "title": "Trump, Democrats target credit cards",
+      "link": "https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/",
+      "description": "The president and Congress could agree on measures that affect interest rates and swipe fees, but which legislation has a chance of passage?",
+      "published": "Mon, 30 Nov 2026 10:08:20 -0500"
     }
   ]
 }
