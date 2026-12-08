@@ -1,9 +1,33 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-06T20:29:01.253691Z",
-  "generated_date": "2026-12-06",
-  "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
+  "generated_at": "2026-12-08T01:57:57.198892Z",
+  "generated_date": "2026-12-08",
+  "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on regulation, product + fintech innovation.",
   "articles": [
+    {
+      "title": "Mastercard clutches Cap One cards",
+      "link": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
+      "description": "The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover network.",
+      "published": "Mon, 07 Dec 2026 11:49:31 -0500"
+    },
+    {
+      "title": "Apple maneuvers in wallet lawsuit",
+      "link": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/",
+      "description": "The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge&rsquo;s dissent.",
+      "published": "Mon, 07 Dec 2026 10:39:00 -0500"
+    },
+    {
+      "title": "Payments were just the beginning. Here\u2019s what comes next for platforms.",
+      "link": "https://www.paymentsdive.com/spons/payments-were-just-the-beginning-heres-what-comes-next-for-platforms/875815/",
+      "description": "Payments were the start. See how platforms can build their next competitive edge.",
+      "published": "Mon, 07 Dec 2026 05:00:00 -0500"
+    },
+    {
+      "title": "The 67% signal: Why card issuers should act on flexible credentials",
+      "link": "https://www.paymentsdive.com/spons/the-67-signal-why-card-issuers-should-act-on-flexible-credentials-2/876470/",
+      "description": "67% want one card for debit, credit and BNPL. Don&rsquo;t let a competitor give it to them first.",
+      "published": "Mon, 07 Dec 2026 05:00:00 -0500"
+    },
     {
       "title": "Amex touts transit payments",
       "link": "https://www.paymentsdive.com/news/amex-touts-transit-payments/876430/",
@@ -25,32 +49,8 @@
     {
       "title": "How PayPal is wooing merchants",
       "link": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
-      "description": "The company&rsquo;s outgoing chief financial and operating officer described this week how the digital payments player has reworked its approach to merchants.",
+      "description": "The company&rsquo;s outgoing chief financial and operating officer described how the digital payments player has reworked its approach to merchants.",
       "published": "Thu, 03 Dec 2026 10:18:00 -0500"
-    },
-    {
-      "title": "Inside Block\u2019s $1.6B legal spending",
-      "link": "https://www.paymentsdive.com/news/inside-blocks-16b-legal-spending/876142/",
-      "description": "The Cash App parent appears keen to resolve legal issues arising from compliance issues, with three recent settlements of nearly $1.6 billion.",
-      "published": "Wed, 02 Dec 2026 10:45:03 -0500"
-    },
-    {
-      "title": "How B2B payments are evolving",
-      "link": "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/",
-      "description": "Technology catalysts may finally help steer business-to-business payments to electronic rails, benefitting supplier-buyer transactions.",
-      "published": "Wed, 02 Dec 2026 10:25:00 -0500"
-    },
-    {
-      "title": "Agentic fraud creeps into holidays",
-      "link": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/",
-      "description": "For consumers eager to try agentic payments, and retailers seeking to cash in on them, fraudsters are lurking.",
-      "published": "Tue, 01 Dec 2026 10:50:00 -0500"
-    },
-    {
-      "title": "Airwallex creates chief AI post",
-      "link": "https://www.paymentsdive.com/news/airwallex-creates-chief-ai-post/875978/",
-      "description": "The business payments and finance firm is tasking Lance Co Ting Keh with expanding artificial intelligence capabilities across its software products.",
-      "published": "Tue, 01 Dec 2026 10:27:00 -0500"
     }
   ]
 }
