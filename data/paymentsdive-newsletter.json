@@ -1,9 +1,21 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-10T02:58:38.924343Z",
-  "generated_date": "2026-12-10",
+  "generated_at": "2026-12-11T05:50:48.194280Z",
+  "generated_date": "2026-12-11",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on regulation, product + fintech innovation.",
   "articles": [
+    {
+      "title": "Amex weighs in on rate cap",
+      "link": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
+      "description": "The card company&rsquo;s chief executive said the debate will turn on any proposed limitation, but added that 10% is a non-starter.",
+      "published": "Thu, 10 Dec 2026 11:21:00 -0500"
+    },
+    {
+      "title": "Cards compete using lounges",
+      "link": "https://www.paymentsdive.com/news/cards-compete-using-lounges/876948/",
+      "description": "Southwest has joined the race to attract premium card holders by announcing this week it will have the largest airport lounge in the Americas.",
+      "published": "Thu, 10 Dec 2026 09:45:26 -0500"
+    },
     {
       "title": "Visa CEO rips card rate cap idea",
       "link": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
@@ -39,18 +51,6 @@
       "link": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
       "description": "The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover network.",
       "published": "Mon, 07 Dec 2026 11:49:31 -0500"
-    },
-    {
-      "title": "Apple maneuvers in wallet lawsuit",
-      "link": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/",
-      "description": "The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge&rsquo;s dissent.",
-      "published": "Mon, 07 Dec 2026 10:39:00 -0500"
-    },
-    {
-      "title": "The 67% signal: Why card issuers should act on flexible credentials",
-      "link": "https://www.paymentsdive.com/spons/the-67-signal-why-card-issuers-should-act-on-flexible-credentials-2/876470/",
-      "description": "67% want one card for debit, credit and BNPL. Don&rsquo;t let a competitor give it to them first.",
-      "published": "Mon, 07 Dec 2026 05:00:00 -0500"
     }
   ]
 }
