@@ -1,9 +1,21 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-11T05:50:48.194280Z",
-  "generated_date": "2026-12-11",
+  "generated_at": "2026-12-12T05:51:29.274573Z",
+  "generated_date": "2026-12-12",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on regulation, product + fintech innovation.",
   "articles": [
+    {
+      "title": "Western Union can\u2019t halt Intermex deal, court says",
+      "link": "https://www.paymentsdive.com/news/western-union-cant-halt-intermex-deal-court-says/877100/",
+      "description": "The cross-border payments company was prohibited by the Delaware Court of Chancery from terminating its purchase of International Money Express, at least for now.",
+      "published": "Fri, 11 Dec 2026 10:52:00 -0500"
+    },
+    {
+      "title": "Affirm wins FDIC bank approval",
+      "link": "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
+      "description": "The buy now, pay later company secured deposit insurance from the agency and aims to launch its bank next summer.",
+      "published": "Fri, 11 Dec 2026 10:30:00 -0500"
+    },
     {
       "title": "Amex weighs in on rate cap",
       "link": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
@@ -39,18 +51,6 @@
       "link": "https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/",
       "description": "Merchants, issuers and consumers are sorting through how to adapt to artificial intelligence agents wielding credit cards, a payments consultant said.",
       "published": "Tue, 08 Dec 2026 10:08:00 -0500"
-    },
-    {
-      "title": "Holiday BNPL use expands loan juggling",
-      "link": "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/",
-      "description": "Many consumers were intentional with credit cards and buy now, pay later loans this year, but the rising cost of essentials is pressuring budgets.",
-      "published": "Tue, 08 Dec 2026 07:00:00 -0500"
-    },
-    {
-      "title": "Mastercard clutches Cap One cards",
-      "link": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
-      "description": "The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover network.",
-      "published": "Mon, 07 Dec 2026 11:49:31 -0500"
     }
   ]
 }
