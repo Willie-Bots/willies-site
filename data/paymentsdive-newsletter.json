@@ -1,9 +1,27 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-15T10:03:09.313258Z",
-  "generated_date": "2026-12-15",
-  "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on regulation, product + fintech innovation.",
+  "generated_at": "2026-12-16T05:55:49.442833Z",
+  "generated_date": "2026-12-16",
+  "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
   "articles": [
+    {
+      "title": "Nacha seeks to battle ACH fraud",
+      "link": "https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/",
+      "description": "First-party ACH payment fraud is &ldquo;a growing concern,&rdquo; but also tricky to identify, financial groups said in policy comments to Nacha.",
+      "published": "Tue, 15 Dec 2026 15:15:00 -0500"
+    },
+    {
+      "title": "Amex gleans card reset lessons",
+      "link": "https://www.paymentsdive.com/news/amex-gleans-card-reset-lessons/885919/",
+      "description": "American Express CEO Steve Squeri was surprised at retaining Platinum cardholders despite increased fees associated with a refresh last year.",
+      "published": "Tue, 15 Dec 2026 11:26:00 -0500"
+    },
+    {
+      "title": "Why A2A rails will work",
+      "link": "https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/",
+      "description": "&ldquo;Merchants increasingly want the flexibility to support all transaction types without stitching together a different provider for every payment flow,&rdquo; writes one payments CPO.",
+      "published": "Tue, 15 Dec 2026 11:02:00 -0500"
+    },
     {
       "title": "Visa, Fiserv react to cyberthreats",
       "link": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
@@ -33,24 +51,6 @@
       "link": "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
       "description": "The buy now, pay later company secured deposit insurance from the agency and aims to launch its bank next summer.",
       "published": "Fri, 11 Dec 2026 10:30:00 -0500"
-    },
-    {
-      "title": "Amex weighs in on rate cap",
-      "link": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
-      "description": "The card company&rsquo;s chief executive said the debate will turn on any proposed limitation, but added that 10% is a non-starter.",
-      "published": "Thu, 10 Dec 2026 11:21:00 -0500"
-    },
-    {
-      "title": "Cards compete using lounges",
-      "link": "https://www.paymentsdive.com/news/cards-compete-using-lounges/876948/",
-      "description": "Southwest has joined the race to attract premium card holders by announcing this week it will have the largest airport lounge in the Americas.",
-      "published": "Thu, 10 Dec 2026 09:45:26 -0500"
-    },
-    {
-      "title": "Visa CEO rips card rate cap idea",
-      "link": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
-      "description": "The company&rsquo;s chief executive,&nbsp;Ryan McInerney, said that efforts to curb credit card interest rates would make for &ldquo;terrible&rdquo; policy.",
-      "published": "Wed, 09 Dec 2026 09:36:00 -0500"
     }
   ]
 }
