@@ -1,9 +1,21 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-16T05:55:49.442833Z",
+  "generated_at": "2026-12-16T21:02:10.485701Z",
   "generated_date": "2026-12-16",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
   "articles": [
+    {
+      "title": "How shoppers pay for the holidays",
+      "link": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
+      "description": "While credit card spending remained flat, consumers across all income levels are increasingly turning to BNPL providers, a Bank of America analysis found.",
+      "published": "Wed, 16 Dec 2026 09:51:26 -0500"
+    },
+    {
+      "title": "Klarna pays $16M in FTC case",
+      "link": "https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/",
+      "description": "The pay-later company agreed to settle Federal Trade Commission allegations that it didn&rsquo;t provide promised consumer protections.",
+      "published": "Wed, 16 Dec 2026 08:20:00 -0500"
+    },
     {
       "title": "Nacha seeks to battle ACH fraud",
       "link": "https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/",
@@ -39,18 +51,6 @@
       "link": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
       "description": "Stop viewing checkout as the bottom of the funnel &mdash; it&rsquo;s where your best new customers are won.",
       "published": "Mon, 14 Dec 2026 05:00:00 -0500"
-    },
-    {
-      "title": "Western Union can\u2019t halt Intermex deal, court says",
-      "link": "https://www.paymentsdive.com/news/western-union-cant-halt-intermex-deal-court-says/877100/",
-      "description": "The cross-border payments company was prohibited by the Delaware Court of Chancery from terminating its purchase of International Money Express, at least for now.",
-      "published": "Fri, 11 Dec 2026 10:52:00 -0500"
-    },
-    {
-      "title": "Affirm wins FDIC bank approval",
-      "link": "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
-      "description": "The buy now, pay later company secured deposit insurance from the agency and aims to launch its bank next summer.",
-      "published": "Fri, 11 Dec 2026 10:30:00 -0500"
     }
   ]
 }
