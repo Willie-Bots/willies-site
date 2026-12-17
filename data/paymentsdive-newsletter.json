@@ -1,9 +1,15 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-16T21:02:10.485701Z",
-  "generated_date": "2026-12-16",
+  "generated_at": "2026-12-17T17:54:41.043908Z",
+  "generated_date": "2026-12-17",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
   "articles": [
+    {
+      "title": "Coinflow raises $42M for expansion",
+      "link": "https://www.paymentsdive.com/news/coinflow-raises-42m-for-expansion/886178/",
+      "description": "With more capital in its coffers from an equity funding round, the company is planning international expansion.",
+      "published": "Thu, 17 Dec 2026 11:18:58 -0500"
+    },
     {
       "title": "How shoppers pay for the holidays",
       "link": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
@@ -45,12 +51,6 @@
       "link": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
       "description": "Google&rsquo;s direct checkout from YouTube ads removes sales friction, but also may raise questions about where the consumer is sending payments.",
       "published": "Mon, 14 Dec 2026 10:20:47 -0500"
-    },
-    {
-      "title": "Stop treating the payments page as the bottom of the funnel",
-      "link": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
-      "description": "Stop viewing checkout as the bottom of the funnel &mdash; it&rsquo;s where your best new customers are won.",
-      "published": "Mon, 14 Dec 2026 05:00:00 -0500"
     }
   ]
 }
