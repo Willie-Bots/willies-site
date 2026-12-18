@@ -1,14 +1,26 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-17T17:54:41.043908Z",
-  "generated_date": "2026-12-17",
+  "generated_at": "2026-12-18T17:42:19.282215Z",
+  "generated_date": "2026-12-18",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
   "articles": [
+    {
+      "title": "Amex, Fiserv expand ties",
+      "link": "https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/",
+      "description": "The card company and the processor plan to introduce new card services and deepen the integration of Amex and Fiserv services for businesses, including via Clover.",
+      "published": "Fri, 18 Dec 2026 10:13:00 -0500"
+    },
     {
       "title": "Coinflow raises $42M for expansion",
       "link": "https://www.paymentsdive.com/news/coinflow-raises-42m-for-expansion/886178/",
       "description": "With more capital in its coffers from an equity funding round, the company is planning international expansion.",
       "published": "Thu, 17 Dec 2026 11:18:58 -0500"
+    },
+    {
+      "title": "Meta slammed over scam ads",
+      "link": "https://www.paymentsdive.com/news/meta-slammed-over-scam-ads/886176/",
+      "description": "The social media company was dinged at a Senate hearing for not taking more steps to stop scammers committing fraud via its platforms.",
+      "published": "Thu, 17 Dec 2026 10:47:00 -0500"
     },
     {
       "title": "How shoppers pay for the holidays",
@@ -39,18 +51,6 @@
       "link": "https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/",
       "description": "&ldquo;Merchants increasingly want the flexibility to support all transaction types without stitching together a different provider for every payment flow,&rdquo; writes one payments CPO.",
       "published": "Tue, 15 Dec 2026 11:02:00 -0500"
-    },
-    {
-      "title": "Visa, Fiserv react to cyberthreats",
-      "link": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
-      "description": "The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.",
-      "published": "Mon, 14 Dec 2026 11:01:00 -0500"
-    },
-    {
-      "title": "Will payments flow on YouTube?",
-      "link": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
-      "description": "Google&rsquo;s direct checkout from YouTube ads removes sales friction, but also may raise questions about where the consumer is sending payments.",
-      "published": "Mon, 14 Dec 2026 10:20:47 -0500"
     }
   ]
 }
