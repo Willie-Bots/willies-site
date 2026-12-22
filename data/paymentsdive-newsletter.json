@@ -1,9 +1,21 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-21T21:02:38.588551Z",
-  "generated_date": "2026-12-21",
-  "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, regulation.",
+  "generated_at": "2026-12-22T19:18:02.603339Z",
+  "generated_date": "2026-12-22",
+  "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, product + fintech innovation.",
   "articles": [
+    {
+      "title": "Stripe\u2019s Bridge lands bank charter",
+      "link": "https://www.paymentsdive.com/news/stripes-bridge-lands-bank-charter/886574/",
+      "description": "The stablecoin infrastructure firm received final approval for a national trust charter from the Office of the Comptroller of the Currency this week.",
+      "published": "Tue, 22 Dec 2026 10:33:00 -0500"
+    },
+    {
+      "title": "Corpay dropped higher Bill bid",
+      "link": "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/",
+      "description": "The payments company had initially planned to swallow Bill on its own, but dropped that offer and later joined forces with investment firm TPG.",
+      "published": "Tue, 22 Dec 2026 09:35:00 -0500"
+    },
     {
       "title": "FIS, PayPal make C-suite hires",
       "link": "https://www.paymentsdive.com/news/fis-paypal-make-c-suite-hires/886459/",
@@ -39,18 +51,6 @@
       "link": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
       "description": "While credit card spending remained flat, consumers across all income levels are increasingly turning to BNPL providers, a Bank of America analysis found.",
       "published": "Wed, 16 Dec 2026 09:51:26 -0500"
-    },
-    {
-      "title": "Klarna pays $16M in FTC case",
-      "link": "https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/",
-      "description": "The pay-later company agreed to settle Federal Trade Commission allegations that it didn&rsquo;t provide promised consumer protections.",
-      "published": "Wed, 16 Dec 2026 08:20:00 -0500"
-    },
-    {
-      "title": "Nacha seeks to battle ACH fraud",
-      "link": "https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/",
-      "description": "First-party ACH payment fraud is &ldquo;a growing concern,&rdquo; but also tricky to identify, financial groups said in policy comments to Nacha.",
-      "published": "Tue, 15 Dec 2026 15:15:00 -0500"
     }
   ]
 }
