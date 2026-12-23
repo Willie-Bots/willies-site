@@ -1,9 +1,21 @@
 {
   "source": "https://www.paymentsdive.com/feeds/news/",
-  "generated_at": "2026-12-22T19:18:02.603339Z",
-  "generated_date": "2026-12-22",
+  "generated_at": "2026-12-23T18:58:51.078273Z",
+  "generated_date": "2026-12-23",
   "summary": "Today\u2019s PaymentsDive recap: 8 new stories, with focus on fraud/security, product + fintech innovation.",
   "articles": [
+    {
+      "title": "MoneyGram fined over cyberattack",
+      "link": "https://www.paymentsdive.com/news/moneygram-fined-over-cyberattack/886737/",
+      "description": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
+      "published": "Wed, 23 Dec 2026 11:25:46 -0500"
+    },
+    {
+      "title": "BofA sharpens scam-fighting strategy",
+      "link": "https://www.paymentsdive.com/news/bofa-sharpens-scam-fighting-strategy/886598/",
+      "description": "&ldquo;What we&rsquo;ve learned is that we have to keep reminding clients to take advantage of the tools that are available&rdquo; as scam tactics become more sophisticated, said Jenn Ehresman, BofA&rsquo;s head of consumer client protection.",
+      "published": "Tue, 22 Dec 2026 17:29:00 -0500"
+    },
     {
       "title": "Stripe\u2019s Bridge lands bank charter",
       "link": "https://www.paymentsdive.com/news/stripes-bridge-lands-bank-charter/886574/",
@@ -39,18 +51,6 @@
       "link": "https://www.paymentsdive.com/news/coinflow-raises-42m-for-expansion/886178/",
       "description": "With more capital in its coffers from an equity funding round, the company is planning international expansion.",
       "published": "Thu, 17 Dec 2026 11:18:58 -0500"
-    },
-    {
-      "title": "Meta slammed over scam ads",
-      "link": "https://www.paymentsdive.com/news/meta-slammed-over-scam-ads/886176/",
-      "description": "The social media company was dinged at a Senate hearing for not taking more steps to stop scammers committing fraud via its platforms.",
-      "published": "Thu, 17 Dec 2026 10:47:00 -0500"
-    },
-    {
-      "title": "How shoppers pay for the holidays",
-      "link": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
-      "description": "While credit card spending remained flat, consumers across all income levels are increasingly turning to BNPL providers, a Bank of America analysis found.",
-      "published": "Wed, 16 Dec 2026 09:51:26 -0500"
     }
   ]
 }
